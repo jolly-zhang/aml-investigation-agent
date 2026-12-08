@@ -107,13 +107,9 @@ cd frontend && npm install && npm run dev
 
 ## 演示与展示
 
-![预警队列](docs/screenshot-queue.png)
+![决策轨迹](docs/screenshot-timeline.png)
 
-![调查轨迹](docs/screenshot-timeline.png)
-
-![证据与结论](docs/screenshot-evidence.png)
-
-[点击查看导出的 PDF 报告](docs/sample-report.pdf)
+![结论与证据](docs/screenshot-conclusion.png)
 
 界面分为预警队列、决策轨迹和证据面板。轨迹按 SSE 事件展开本步要核对的问题、实际调用的工具和返回摘要；证据面板按主张中的序号回链到原始字段。PDF 含调查概要、结论理由、主张与证据、决策轨迹，以及审计哈希附录，页脚标明「虚构演示数据」。
 
